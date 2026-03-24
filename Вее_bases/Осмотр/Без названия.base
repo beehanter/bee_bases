@@ -1,0 +1,22 @@
+filters:
+  and:
+    - file.folder.containsAll("Осмотр")
+formulas:
+  фото: ""
+views:
+  - type: table
+    name: Таблица
+    groupBy:
+      property: дупло
+      direction: ASC
+    order:
+      - осмотр
+      - дупло
+      - дата
+      - время
+  - type: table
+    name: представление
+    order:
+      - file.name
+      - formula.фото
+    rowHeight: medium

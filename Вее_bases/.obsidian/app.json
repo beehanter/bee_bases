@@ -1,0 +1,23 @@
+{
+  "promptDelete": false,
+  "propertiesInDocument": "source",
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "uriCallbacks": true,
+  "newLinkFormat": "shortest",
+  "attachmentFolderPath": "_official/Files",
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "openBehavior": "file:START",
+  "livePreview": false,
+  "foldHeading": false,
+  "foldIndent": false,
+  "defaultViewMode": "preview",
+  "spellcheck": false
+}

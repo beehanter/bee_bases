@@ -1,0 +1,78 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "_official/Templaters",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_system_commands": true,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "Дупло",
+      "template": "_official/Templaters/Дупло.md"
+    },
+    {
+      "folder": "Пчеловод",
+      "template": "_official/Templaters/Пчеловод.md"
+    },
+    {
+      "folder": "Ловушка",
+      "template": "_official/Templaters/Ловушка.md"
+    },
+    {
+      "folder": "Матка",
+      "template": "_official/Templaters/Матка.md"
+    },
+    {
+      "folder": "Осмотр",
+      "template": "_official/Templaters/Осмотр.md"
+    },
+    {
+      "folder": "Пасека",
+      "template": "_official/Templaters/Пасека.md"
+    },
+    {
+      "folder": "Участок",
+      "template": "_official/Templaters/Участок.md"
+    },
+    {
+      "folder": "Тест",
+      "template": "_official/Templaters/Тест.md"
+    },
+    {
+      "folder": "Кормушка",
+      "template": "_official/Templaters/Кормушка.md"
+    },
+    {
+      "folder": "Пчёлы",
+      "template": "_official/Templaters/Пчёлы.md"
+    },
+    {
+      "folder": "Точки",
+      "template": "_official/Templaters/Точка.md"
+    }
+  ],
+  "enable_file_templates": false,
+  "file_templates": [
+    {
+      "regex": ".*",
+      "template": ""
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    ""
+  ],
+  "intellisense_render": 1
+}

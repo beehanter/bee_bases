@@ -1,0 +1,34 @@
+{
+  "pluginList": [
+    "bgarciamoura/obsidian-notion-bases-plugin",
+    "anteloc/obsidian-grafika-plugin",
+    "ParkPavel/obs-projects-plus"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "bgarciamoura/obsidian-notion-bases-plugin",
+      "version": ""
+    },
+    {
+      "repo": "anteloc/obsidian-grafika-plugin",
+      "version": ""
+    },
+    {
+      "repo": "ParkPavel/obs-projects-plus",
+      "version": ""
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": true,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": true,
+  "allowIncompatiblePlugins": false
+}

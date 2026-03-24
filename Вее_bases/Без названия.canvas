@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"baf3aa814b5dfb48","type":"file","file":"START.md","x":-595,"y":-460,"width":275,"height":260},
+		{"id":"50aa1c991bb0b164","type":"file","file":"_official/ЛОКАЛЬНАЯ НАСТРОЙКА.md","x":-280,"y":-460,"width":280,"height":260},
+		{"id":"c5c61cc1d654d65e","type":"text","text":"Дупло","x":-595,"y":-160,"width":180,"height":50,"color":"1"},
+		{"id":"0693cd68b4fea7cc","type":"text","text":"Кормушка","x":-595,"y":-100,"width":180,"height":50,"color":"2"},
+		{"id":"23c869f2e20f6704","type":"text","text":"Ловушка","x":-595,"y":-40,"width":180,"height":50,"color":"3"}
+	],
+	"edges":[
+		{"id":"417372baaa01286a","fromNode":"baf3aa814b5dfb48","fromSide":"right","toNode":"50aa1c991bb0b164","toSide":"left"},
+		{"id":"0918aae2d754061a","fromNode":"baf3aa814b5dfb48","fromSide":"bottom","toNode":"c5c61cc1d654d65e","toSide":"top"},
+		{"id":"f4f3ed1cf77f044a","fromNode":"baf3aa814b5dfb48","fromSide":"bottom","toNode":"0693cd68b4fea7cc","toSide":"top"},
+		{"id":"c0dd75042de01b07","fromNode":"baf3aa814b5dfb48","fromSide":"bottom","toNode":"23c869f2e20f6704","toSide":"top"}
+	]
+}

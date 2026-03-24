@@ -1,0 +1,229 @@
+{
+  "main": {
+    "id": "4683d59f85094c4c",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf793300ab0f5d2d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bcef3db9b379f952",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templaters/Temp_koloda.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Temp_koloda"
+            }
+          },
+          {
+            "id": "2536f7c3f0e28329",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Templaters/Scripts/Koloda.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Koloda"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b3ce9ccac3b9fc1",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "ab5b53b39a0a8c85",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Файловый менеджер"
+        }
+      },
+      {
+        "id": "65efaaaa0712779a",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "tag:#дуб",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Поиск"
+        }
+      },
+      {
+        "id": "14dff633d100129c",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Теги"
+        }
+      },
+      {
+        "id": "9c717afaab247b34",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Все свойства"
+        }
+      },
+      {
+        "id": "2959dca42c7fa6d0",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Закладки"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "073b578b5e28afd0",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "df6f6fe3ba123419",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Без названия.base",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Обратные ссылки"
+        }
+      },
+      {
+        "id": "ae001a42ebc12d21",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Без названия.base",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Исходящие ссылки"
+        }
+      },
+      {
+        "id": "5ec01b8cc320406c",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Koloda/9.md",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Структура"
+        }
+      }
+    ],
+    "currentTab": 2
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "2536f7c3f0e28329",
+  "lastOpenFiles": [
+    "Templaters/Temp_koloda.md",
+    "Koloda/1.md",
+    "Koloda/_tegs_edit.md",
+    "Koloda/10.md",
+    "Koloda/11.md",
+    "Templaters/Scripts/Koloda.md",
+    "Files/IMG_20260202_154108.jpg",
+    "Koloda/9.md",
+    "Files",
+    "VID_20260202_151700.mp4",
+    "IMG_20260202_151559.jpg",
+    "Koloda/8.md",
+    "IMG_20260130_145611 1.jpg",
+    "IMG_20260130_145611.jpg",
+    "Koloda/7.md",
+    "Koloda/6.md",
+    "Koloda/5.md",
+    "Koloda/_tegs_edit.yml",
+    "Koloda/_tegs_edit.yaml.md",
+    "Koloda/4.md",
+    "Templaters/Scripts/_tegs.md",
+    "Koloda/_tegs_edit.yaml",
+    "Koloda/2.md",
+    "Koloda/3.md",
+    "Koloda/Без названия 1.md",
+    "Koloda/Без названия.canvas",
+    "Koloda/Koloda/1.md",
+    "Koloda/Koloda",
+    "Без названия.base",
+    "Koloda/0.md",
+    "Templaters/Scripts",
+    "IMG_20260120_115056.jpg",
+    "VID_20260130_115119.mp4",
+    "Templaters/Koloda. md.md",
+    "copilot/copilot-conversations/9.11_and_9.8,_which_is_bigger@20260125_112242.md",
+    "copilot/copilot-conversations/Кто_ты@20260125_111351.md",
+    "copilot/copilot-conversations",
+    "copilot",
+    "Без названия.md"
+  ]
+}

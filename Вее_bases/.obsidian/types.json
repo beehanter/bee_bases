@@ -1,0 +1,32 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "koloda": "text",
+    "date": "date",
+    "place": "text",
+    "beekeeper": "text",
+    "tree": "multitext",
+    "material": "multitext",
+    "update": "datetime",
+    "start": "datetime",
+    "time": "datetime",
+    "start_time": "datetime",
+    "return_time": "datetime",
+    "обновление": "datetime",
+    "улетела": "datetime",
+    "вернулась": "datetime",
+    "растояние": "number",
+    "внутр_диаметр": "number",
+    "наруж_диаметр": "number",
+    "высота": "number",
+    "высота_гнезда": "number",
+    "температура": "number",
+    "кол-во_семей": "number",
+    "дата_основания": "date",
+    "координаты": "text",
+    "дупло": "number",
+    "осмотр": "number"
+  }
+}
